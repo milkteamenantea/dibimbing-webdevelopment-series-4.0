@@ -1,0 +1,200 @@
+.frame {
+    background-color: transparent;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+  }
+  
+  .frame .overlap-group-wrapper {
+    overflow-x: hidden;
+    width: 1196px;
+    height: 720px;
+  }
+  
+  .frame .overlap-group {
+    position: relative;
+    width: 1201px;
+    height: 720px;
+    left: -4px;
+  }
+  
+  .frame .rectangle {
+    position: absolute;
+    width: 1200px;
+    height: 720px;
+    top: 0;
+    left: 0;
+  }
+  
+  .frame .random {
+    position: absolute;
+    width: 95px;
+    height: 83px;
+    top: 25px;
+    left: 109px;
+    object-fit: cover;
+  }
+  
+  .frame .user {
+    left: 600px;
+    position: absolute;
+    width: 32px;
+    height: 29px;
+    top: 49px;
+    object-fit: cover;
+  }
+  
+  .frame .user-graduate {
+    left: 667px;
+    position: absolute;
+    width: 32px;
+    height: 29px;
+    top: 49px;
+    object-fit: cover;
+  }
+  
+  .frame .customer-service {
+    position: absolute;
+    width: 31px;
+    height: 29px;
+    top: 49px;
+    left: 962px;
+    object-fit: cover;
+  }
+  
+  .frame .diploma {
+    position: absolute;
+    width: 32px;
+    height: 29px;
+    top: 49px;
+    left: 909px;
+    object-fit: cover;
+  }
+  
+  .frame .workflow-setting-alt {
+    position: absolute;
+    width: 31px;
+    height: 29px;
+    top: 49px;
+    left: 854px;
+    object-fit: cover;
+  }
+  
+  .frame .briefcase {
+    position: absolute;
+    width: 32px;
+    height: 29px;
+    top: 49px;
+    left: 791px;
+    object-fit: cover;
+  }
+  
+  .frame .img {
+    position: absolute;
+    width: 259px;
+    height: 246px;
+    top: 147px;
+    left: 941px;
+  }
+  
+  .frame .trophy-achievement {
+    position: absolute;
+    width: 30px;
+    height: 29px;
+    top: 49px;
+    left: 731px;
+    object-fit: cover;
+  }
+  
+  .frame .i-am-a-highly {
+    position: absolute;
+    width: 517px;
+    height: 64px;
+    top: 383px;
+    left: 88px;
+  }
+  
+  .frame .DIBIMBING-ID-WEBSITE {
+    position: absolute;
+    width: 520px;
+    height: 9px;
+    top: 269px;
+    left: 89px;
+    background-blend-mode: darken;
+  }
+  
+  .frame .hi-im-fia {
+    position: absolute;
+    width: 261px;
+    height: 46px;
+    top: 319px;
+    left: 91px;
+  }
+  
+  .frame .rectangle-2 {
+    position: absolute;
+    width: 188px;
+    height: 29px;
+    top: 467px;
+    left: 88px;
+  }
+  
+  .frame .wanna-know-more {
+    position: absolute;
+    width: 153px;
+    height: 6px;
+    top: 477px;
+    left: 106px;
+  }
+  
+  .frame .rectangle-3 {
+    position: absolute;
+    width: 105px;
+    height: 34px;
+    top: 49px;
+    left: 1037px;
+  }
+  
+  .frame .DOWNLOAD-CV {
+    position: absolute;
+    width: 76px;
+    height: 7px;
+    top: 63px;
+    left: 1052px;
+  }
+  
+  .frame .rectangle-4 {
+    position: absolute;
+    width: 1201px;
+    height: 63px;
+    top: 657px;
+    left: 0;
+  }
+  
+  .frame .c-fiamutiara {
+    position: absolute;
+    width: 101px;
+    height: 8px;
+    top: 681px;
+    left: 563px;
+  }
+  
+  .frame .fm {
+    position: absolute;
+    width: 297px;
+    height: 296px;
+    top: 225px;
+    left: 807px;
+    object-fit: cover;
+  }
+  
+  .frame .update-arrow-with {
+    position: absolute;
+    width: 319px;
+    height: 314px;
+    top: 217px;
+    left: 796px;
+    object-fit: cover;
+  }
+  
